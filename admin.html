@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin Dashboard | EmpowerHer</title>
+  <link rel="stylesheet" href="admin.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="admin-container">
+    <header class="admin-header">
+      <h1><i class="fas fa-cog"></i> Edit Landing Page Content</h1>
+      <a href="index.html" class="view-site">← View Site</a>
+    </header>
+
+    <form id="admin-form">
+      <!-- Hero Section -->
+      <fieldset>
+        <legend>🌟 Hero Section</legend>
+        <div class="form-group">
+          <label>Main Headline</label>
+          <input type="text" id="heroTitle" placeholder="Unlock Your Inner Power">
+        </div>
+        <div class="form-group">
+          <label>Subheadline</label>
+          <textarea id="heroSubtitle" rows="3"></textarea>
+        </div>
+        <div class="form-group">
+          <label>Button Text</label>
+          <input type="text" id="heroBtnText" placeholder="Start Your Journey →">
+        </div>
+        <div class="form-group">
+          <label>Button Link (URL)</label>
+          <input type="url" id="heroBtnLink" placeholder="https://youraffiliate.com">
+        </div>
+        <div class="form-group">
+          <label>Hero Image URL</label>
+          <input type="url" id="heroImage" placeholder="https://...">
+        </div>
+      </fieldset>
+
+      <!-- About Section -->
+      <fieldset>
+        <legend>📖 About Section</legend>
+        <div class="form-group">
+          <label>Heading</label>
+          <input type="text" id="aboutHeading" placeholder="You Deserve More">
+        </div>
+        <div class="form-group">
+          <label>Description</label>
+          <textarea id="aboutText" rows="4"></textarea>
+        </div>
+      </fieldset>
+
+      <!-- Resources Section -->
+      <fieldset>
+        <legend>🛠️ Resources / Cards</legend>
+        <div class="form-group">
+          <label>Section Heading</label>
+          <input type="text" id="resourcesHeading" placeholder="Tools to Elevate Your Life">
+        </div>
+        <div class="card-group">
+          <div class="card-edit">
+            <h4>Card 1</h4>
+            <input type="text" id="card1Title" placeholder="Title">
+            <textarea id="card1Desc" rows="2" placeholder="Description"></textarea>
+          </div>
+          <div class="card-edit">
+            <h4>Card 2</h4>
+            <input type="text" id="card2Title" placeholder="Title">
+            <textarea id="card2Desc" rows="2" placeholder="Description"></textarea>
+          </div>
+          <div class="card-edit">
+            <h4>Card 3</h4>
+            <input type="text" id="card3Title" placeholder="Title">
+            <textarea id="card3Desc" rows="2" placeholder="Description"></textarea>
+          </div>
+        </div>
+      </fieldset>
+
+      <!-- Testimonials Section -->
+      <fieldset>
+        <legend>💬 Testimonials</legend>
+        <div class="form-group">
+          <label>Section Heading</label>
+          <input type="text" id="testimonialsHeading" placeholder="Real Women, Real Results">
+        </div>
+        <div class="testimonial-group">
+          <div>
+            <label>Testimonial 1</label>
+            <textarea id="testimonial1Text" rows="2"></textarea>
+            <input type="text" id="testimonial1Author" placeholder="Author">
+          </div>
+          <div>
+            <label>Testimonial 2</label>
+            <textarea id="testimonial2Text" rows="2"></textarea>
+            <input type="text" id="testimonial2Author" placeholder="Author">
+          </div>
+          <div>
+            <label>Testimonial 3</label>
+            <textarea id="testimonial3Text" rows="2"></textarea>
+            <input type="text" id="testimonial3Author" placeholder="Author">
+          </div>
+        </div>
+      </fieldset>
+
+      <div class="form-actions">
+        <button type="submit" class="btn-save"><i class="fas fa-save"></i> Save All Changes</button>
+        <button type="button" id="resetDefault" class="btn-outline">Reset to Default</button>
+        <div id="save-message" class="save-message"></div>
+      </div>
+    </form>
+  </div>
+  <script src="admin.js"></script>
+  <!-- Font Awesome for icons (optional) -->
+  <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+</body>
+</html>
